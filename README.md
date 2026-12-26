@@ -11,9 +11,11 @@ currently studying in Japan 🇯🇵.
 - 🌱 Always learning something new
 
 ### 🛠️ Currently Learning
+- C & C++
 - Python
-- C
 - HTML & CSS
+- php
+- javascript
 - Git & GitHub
 
 ### 🎯 Goals
