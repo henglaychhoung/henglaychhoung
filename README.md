@@ -1,14 +1,13 @@
 
 # Greetings! 👋
 
-I'm Chhoung, a Computer Science student from Cambodia 🇰🇭
-currently studying in Japan 🇯🇵.
+I'm Chhoung, a student from Cambodia currently studying in Japan 🇯🇵.
 
 ### 🚀 About Me
+- 🌱 Always willing to learn something new
 - 💻 Interested in Software Development
 - 🤖 Exploring AI and Large Language Models
-- 🔐 Interested in Cybersecurity
-- 🌱 Always learning something new
+- 🔐 Interested in Network and Cybersecurity
 
 ### 🛠️ Currently Learning
 - C & C++
@@ -19,9 +18,10 @@ currently studying in Japan 🇯🇵.
 - Git & GitHub
 
 ### 🎯 Goals
+- Build and Prepare myself for researches
 - Contribute to Open Source
 - Build meaningful projects
-- Explore AI research
+- Explore more on tech! 
 
 ---
 *Learning, building, and growing every day.*
